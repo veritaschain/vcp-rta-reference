@@ -1,5 +1,7 @@
 # Direct test dependencies only; not a complete transitive or OS lockfile.
-# Baseline used for the first-party 2026-10-26 verifier regression runs.
-pytest==9.0.2
-cryptography==46.0.4
+# Pins moved on 2026-12-07; see docs/DEPENDENCY_UPDATE_2026-12-07.md.
+# The 2026-10-26 checkpoint (commit cc695fe) keeps its own copy of this file,
+# with pytest 9.0.2 and cryptography 46.0.4.
+pytest==9.0.3
+cryptography==50.0.2
 asn1crypto==1.5.1

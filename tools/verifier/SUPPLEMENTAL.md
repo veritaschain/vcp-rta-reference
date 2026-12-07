@@ -47,8 +47,12 @@ The later CI portability correction and repeatable full test command are
 recorded in [REPRODUCING.md](REPRODUCING.md); do not infer coverage of other
 OpenSSL versions or platforms from a single run.
 
+The install commands in this file use the pins current since 7 December 2026
+([dated record](../../docs/DEPENDENCY_UPDATE_2026-12-07.md)), not the releases
+named in the paragraph above.
+
 ```sh
-python -m pip install cryptography==46.0.4 asn1crypto==1.5.1
+python -m pip install cryptography==50.0.2 asn1crypto==1.5.1
 python tools/verifier/verify_attested_batch.py /path/to/events.jsonl \
   --security-object /path/to/security_object.json \
   --public-key /trusted/event-signer.pub \
@@ -164,7 +168,7 @@ manufacture a green overall result.
 ## Tests and scope of evidence
 
 ```sh
-python -m pip install cryptography==46.0.4 asn1crypto==1.5.1 pytest==9.0.2
+python -m pip install cryptography==50.0.2 asn1crypto==1.5.1 pytest==9.0.3
 python -m pytest -q tests/test_verifier.py tests/test_attested_batch.py
 ```
 

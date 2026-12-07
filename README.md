@@ -62,6 +62,11 @@ that commit, not an automatically updated claim about every future main.
 External reproduction remains **not established**. This is not a new release
 or a replacement for earlier fixed kits.
 
+The checkpoint recipe installs the checkpoint's own pinned test dependencies
+(`pytest` 9.0.2, `cryptography` 46.0.4). Advisories have since been published
+for both releases, so run the recipe in a disposable environment. On `main` the
+pins moved on 7 December 2026; see the [dated record](docs/DEPENDENCY_UPDATE_2026-12-07.md).
+
 Recorded completion results from the later full-recipe self-check are available
 in the [selected PR #16 CI records](docs/reproduction-results/2026-10-26-pr16/README.md).
 These are unchanged first-party records, not independent review or a complete
