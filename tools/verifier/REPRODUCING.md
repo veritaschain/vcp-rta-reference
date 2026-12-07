@@ -40,6 +40,12 @@ Review dependency updates separately. Reports record actual Python, platform,
 OpenSSL and direct dependency versions. CI uses Python 3.11 (the available patch
 in that line) and 3.13.5 on `ubuntu-24.04`; runner images can change.
 
+On 7 December 2026 the pins on `main` moved to `pytest` 9.0.3 and
+`cryptography` 50.0.2 because advisories had been published for the earlier
+releases; see the [dated record](../../docs/DEPENDENCY_UPDATE_2026-12-07.md).
+The fixed checkpoint is a commit and keeps its own earlier pins (`pytest`
+9.0.2, `cryptography` 46.0.4), so its recipe still installs those releases.
+
 ## Discover the counts for your checkout
 
 `SUITES` in `run_regression.py` is the main-suite registry. Print its minimums
